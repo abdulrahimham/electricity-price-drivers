@@ -1,0 +1,29 @@
+# Python build clutter
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environment (rebuilt from uv.lock, never committed)
+.venv/
+
+# Secrets: the EIA API key lives here and must never reach GitHub
+.env
+
+# Raw data and database files (the pipeline rebuilds them)
+data/
+*.duckdb
+*.duckdb.wal
+
+# dbt build output
+target/
+dbt_packages/
+logs/
+
+# Editor and OS clutter
+.vscode/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
