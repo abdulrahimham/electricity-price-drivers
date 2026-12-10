@@ -1,0 +1,7 @@
+electricity_price_drivers:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/electricity.duckdb
+      threads: 4

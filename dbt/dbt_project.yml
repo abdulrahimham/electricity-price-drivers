@@ -1,0 +1,10 @@
+name: electricity_price_drivers
+version: "1.0.0"
+profile: electricity_price_drivers
+
+model-paths: ["models"]
+
+models:
+  electricity_price_drivers:
+    staging:
+      +materialized: view
